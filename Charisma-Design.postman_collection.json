@@ -1,0 +1,1066 @@
+{
+  "info": {
+    "_postman_id": "91966135-bc75-4eaa-9557-f0bf5fade3f3",
+    "name": "Charisma-Design",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "32121230",
+    "_collection_link": "https://go.postman.co/collection/32121230-91966135-bc75-4eaa-9557-f0bf5fade3f3?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Product",
+      "item": [
+        {
+          "name": "Index",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{BaseUrl}}/products",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "products"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Index",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{BaseUrl}}/products",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:25:01 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Products retrieved successfully\",\n    \"data\": [\n        {\n            \"id\": \"a111b6af-8b74-4da7-9e1d-a255b3640568\",\n            \"sku\": \"SKU-1003\",\n            \"name\": \"Mechanical Keyboard,\",\n            \"description\": \"RGB backlit mechanical keyboard,\",\n            \"price\": 150,\n            \"stock_quantity\": 40,\n            \"low_stock_threshold\": 5,\n            \"status\": \"discontinued\",\n            \"is_low_stock\": false,\n            \"created_at\": \"2026-02-13 09:21:54\",\n            \"updated_at\": \"2026-02-13 09:22:44\"\n        },\n        {\n            \"id\": \"a111b76f-55d0-435d-beba-05d47a8c411e\",\n            \"sku\": \"SKU-1001\",\n            \"name\": \"Mechanical Keyboard,\",\n            \"description\": \"RGB backlit mechanical keyboard,\",\n            \"price\": 150,\n            \"stock_quantity\": 50,\n            \"low_stock_threshold\": 10,\n            \"status\": \"active\",\n            \"is_low_stock\": false,\n            \"created_at\": \"2026-02-13 09:24:00\",\n            \"updated_at\": \"2026-02-13 09:24:00\"\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Low Stock",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{BaseUrl}}/products/low-stock",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "products",
+                "low-stock"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Low Stock",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{BaseUrl}}/products/low-stock",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "low-stock"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:48:44 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Low stock products retrieved successfully\",\n    \"data\": []\n}"
+            },
+            {
+              "name": "Low Stock",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{BaseUrl}}/products/low-stock",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "low-stock"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:49:09 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Low stock products retrieved successfully\",\n    \"data\": [\n        {\n            \"id\": \"a111bb26-211a-40f2-8191-87f364c3d566\",\n            \"sku\": \"SKU-1009\",\n            \"name\": \"Mechanical Keyboard,\",\n            \"description\": \"RGB backlit mechanical keyboard,\",\n            \"price\": 150,\n            \"stock_quantity\": 1,\n            \"low_stock_threshold\": 10,\n            \"status\": \"active\",\n            \"is_low_stock\": true,\n            \"created_at\": \"2026-02-13 09:34:23\",\n            \"updated_at\": \"2026-02-13 09:49:06\"\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Show",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{BaseUrl}}/products/{{productId}}",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "products",
+                "{{productId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Show",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{BaseUrl}}/products/{{productId}}",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "{{productId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:34:38 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Product retrieved successfully\",\n    \"data\": {\n        \"id\": \"a111bb26-211a-40f2-8191-87f364c3d566\",\n        \"sku\": \"SKU-1009\",\n        \"name\": \"Mechanical Keyboard,\",\n        \"description\": \"RGB backlit mechanical keyboard,\",\n        \"price\": 150,\n        \"stock_quantity\": 50,\n        \"low_stock_threshold\": 10,\n        \"status\": \"active\",\n        \"is_low_stock\": false,\n        \"created_at\": \"2026-02-13 09:34:23\",\n        \"updated_at\": \"2026-02-13 09:34:23\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Store",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "sku",
+                  "value": " SKU-1009",
+                  "type": "text"
+                },
+                {
+                  "key": "name",
+                  "value": " Mechanical Keyboard,",
+                  "type": "text"
+                },
+                {
+                  "key": "description",
+                  "value": " RGB backlit mechanical keyboard,",
+                  "type": "text"
+                },
+                {
+                  "key": "price",
+                  "value": " 150.00",
+                  "type": "text"
+                },
+                {
+                  "key": "stock_quantity",
+                  "value": " 50",
+                  "type": "text"
+                },
+                {
+                  "key": "low_stock_threshold",
+                  "value": " 10",
+                  "type": "text"
+                },
+                {
+                  "key": "status",
+                  "value": "active",
+                  "type": "text",
+                  "description": "in : active , inactive, discontinued"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/products",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "products"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Success",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"sku\": \"SKU-1001\",\r\n  \"name\": \"Mechanical Keyboard\",\r\n  \"description\": \"RGB backlit mechanical keyboard\",\r\n  \"price\": 150.00,\r\n  \"stock_quantity\": 50,\r\n  \"low_stock_threshold\": 10,\r\n  \"status\": \"active\"\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BaseUrl}}/products",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:01:34 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Product created successfully\",\n    \"data\": {\n        \"id\": \"a111af69-4ce5-47a7-95e6-ce37f036753c\",\n        \"sku\": \"SKU-1001\",\n        \"name\": \"Mechanical Keyboard\",\n        \"description\": \"RGB backlit mechanical keyboard\",\n        \"price\": 150,\n        \"stock_quantity\": 50,\n        \"low_stock_threshold\": 10,\n        \"status\": \"active\",\n        \"is_low_stock\": false,\n        \"created_at\": \"2026-02-13 09:01:34\",\n        \"updated_at\": \"2026-02-13 09:01:34\"\n    }\n}"
+            },
+            {
+              "name": "Error",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"sku\": \"SKU-1001\",\r\n  \"name\": \"Mechanical Keyboard\",\r\n  \"description\": \"RGB backlit mechanical keyboard\",\r\n  \"price\": 150.00,\r\n  \"stock_quantity\": 50,\r\n//  \"low_stock_threshold\": 10,\r\n  \"status\": \"active\"\r\n}\r\n",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{BaseUrl}}/products",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products"
+                  ]
+                }
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:01:54 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"The sku has already been taken.\",\n    \"errors\": {\n        \"sku\": [\n            \"The sku has already been taken.\"\n        ]\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Adjust stock",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "type",
+                  "value": " increment ",
+                  "type": "text",
+                  "description": "in: increment , decrement"
+                },
+                {
+                  "key": "quantity",
+                  "value": "10",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/products/{{productId}}/stock",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "products",
+                "{{productId}}",
+                "stock"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Adjust stock",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "type",
+                      "value": "decrement",
+                      "type": "text",
+                      "description": "in: increment , decrement"
+                    },
+                    {
+                      "key": "quantity",
+                      "value": "100",
+                      "type": "text"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{BaseUrl}}/products/{{productId}}/stock",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "{{productId}}",
+                    "stock"
+                  ]
+                }
+              },
+              "status": "Unprocessable Content",
+              "code": 422,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:44:42 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": false,\n    \"message\": \"Insufficient stock quantity\"\n}"
+            },
+            {
+              "name": "Adjust stock",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "type",
+                      "value": "decrement",
+                      "type": "text",
+                      "description": "in: increment , decrement"
+                    },
+                    {
+                      "key": "quantity",
+                      "value": "10",
+                      "type": "text"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{BaseUrl}}/products/{{productId}}/stock",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "{{productId}}",
+                    "stock"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:46:10 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Stock adjusted successfully\",\n    \"data\": {\n        \"id\": \"a111bb26-211a-40f2-8191-87f364c3d566\",\n        \"sku\": \"SKU-1009\",\n        \"name\": \"Mechanical Keyboard,\",\n        \"description\": \"RGB backlit mechanical keyboard,\",\n        \"price\": 150,\n        \"stock_quantity\": 50,\n        \"low_stock_threshold\": 10,\n        \"status\": \"active\",\n        \"is_low_stock\": false,\n        \"created_at\": \"2026-02-13 09:34:23\",\n        \"updated_at\": \"2026-02-13 09:46:10\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "sku",
+                  "value": " SKU-1003",
+                  "type": "text"
+                },
+                {
+                  "key": "name",
+                  "value": " Mechanical Keyboard,",
+                  "type": "text"
+                },
+                {
+                  "key": "description",
+                  "value": " RGB backlit mechanical keyboard,",
+                  "type": "text"
+                },
+                {
+                  "key": "price",
+                  "value": " 150.00",
+                  "type": "text"
+                },
+                {
+                  "key": "stock_quantity",
+                  "value": "40",
+                  "type": "text"
+                },
+                {
+                  "key": "low_stock_threshold",
+                  "value": "5",
+                  "type": "text"
+                },
+                {
+                  "key": "status",
+                  "value": "discontinued",
+                  "type": "text",
+                  "description": "in : active , inactive, discontinued"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{BaseUrl}}/products/{{productId}}",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "products",
+                "{{productId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Update",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "body": {
+                  "mode": "urlencoded",
+                  "urlencoded": [
+                    {
+                      "key": "sku",
+                      "value": " SKU-1003",
+                      "type": "text"
+                    },
+                    {
+                      "key": "name",
+                      "value": " Mechanical Keyboard,",
+                      "type": "text"
+                    },
+                    {
+                      "key": "description",
+                      "value": " RGB backlit mechanical keyboard,",
+                      "type": "text"
+                    },
+                    {
+                      "key": "price",
+                      "value": " 150.00",
+                      "type": "text"
+                    },
+                    {
+                      "key": "stock_quantity",
+                      "value": "40",
+                      "type": "text"
+                    },
+                    {
+                      "key": "low_stock_threshold",
+                      "value": "5",
+                      "type": "text"
+                    },
+                    {
+                      "key": "status",
+                      "value": "inactive",
+                      "type": "text",
+                      "description": "in : active , inactive, discontinued"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "{{BaseUrl}}/products/{{productId}}",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "{{productId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:22:06 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Product updated successfully\",\n    \"data\": {\n        \"id\": \"a111b6af-8b74-4da7-9e1d-a255b3640568\",\n        \"sku\": \"SKU-1003\",\n        \"name\": \"Mechanical Keyboard,\",\n        \"description\": \"RGB backlit mechanical keyboard,\",\n        \"price\": 150,\n        \"stock_quantity\": 40,\n        \"low_stock_threshold\": 5,\n        \"status\": \"inactive\",\n        \"is_low_stock\": false,\n        \"created_at\": \"2026-02-13 09:21:54\",\n        \"updated_at\": \"2026-02-13 09:22:06\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{BaseUrl}}/products/{{productId}}",
+              "host": [
+                "{{BaseUrl}}"
+              ],
+              "path": [
+                "products",
+                "{{productId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Delete",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "type": "text"
+                  }
+                ],
+                "url": {
+                  "raw": "{{BaseUrl}}/products/{{productId}}",
+                  "host": [
+                    "{{BaseUrl}}"
+                  ],
+                  "path": [
+                    "products",
+                    "{{productId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Server",
+                  "value": "nginx/1.25.2"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Transfer-Encoding",
+                  "value": "chunked"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept-Encoding"
+                },
+                {
+                  "key": "X-Powered-By",
+                  "value": "PHP/8.3.27"
+                },
+                {
+                  "key": "Cache-Control",
+                  "value": "no-cache, private"
+                },
+                {
+                  "key": "Date",
+                  "value": "Fri, 13 Feb 2026 09:32:23 GMT"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Encoding",
+                  "value": "gzip"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"success\": true,\n    \"message\": \"Product deleted successfully\"\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "BaseUrl",
+      "value": "",
+      "type": "default"
+    },
+    {
+      "key": "productId",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
