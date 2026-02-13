@@ -1,0 +1,12 @@
+<?php
+
+namespace App\Entities\Scopes;
+
+trait [modelNameUc]Scopes
+{
+    use BaseScopes;
+    public array $filters = [
+
+    ];
+
+}

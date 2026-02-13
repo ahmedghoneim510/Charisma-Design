@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Services\CoreLogic;
+
+use App\Repository[namespacePrefix]\[modelNameUc]RepositoryInterface;
+
+class [modelNameUc]Service
+{
+    protected [modelNameUc]RepositoryInterface $repository;
+
+    public function __construct([modelNameUc]RepositoryInterface $repository)
+    {
+        $this->repository = $repository;
+
+    }
+}

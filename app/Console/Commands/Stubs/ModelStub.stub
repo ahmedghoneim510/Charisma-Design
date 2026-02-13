@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Models;
+
+use App\Entities\Relations\[modelNameUc]Relations;
+use App\Entities\Scopes\[modelNameUc]Scopes;
+use Illuminate\Database\Eloquent\Model;
+
+class [modelNameUc] extends Model
+{
+    use [modelNameUc]Relations, [modelNameUc]Scopes;
+    protected $fillable = [
+
+    ];
+    public $defiedRelations =[];
+}

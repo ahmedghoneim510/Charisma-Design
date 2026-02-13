@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Repository\Eloquent[namespacePrefix];
+
+use App\Models\[modelNameUc];
+use App\Repository\Eloquent\Repository;
+use App\Repository[namespacePrefix]\[modelNameUc]RepositoryInterface;
+use Illuminate\Database\Eloquent\Model;
+
+class [modelNameUc]Repository extends Repository implements [modelNameUc]RepositoryInterface
+{
+    protected Model $model;
+
+    public function __construct([modelNameUc] $model)
+    {
+        parent::__construct($model);
+    }
+}

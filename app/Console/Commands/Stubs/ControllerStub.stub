@@ -1,0 +1,63 @@
+<?php
+
+namespace App\Http\Controllers[namespacePrefix];
+
+use App\Http\Controllers\Controller;
+use App\Http\Requests\[modelNameUc]Request;
+use App\Http\Resources\[modelNameUc]Resource;
+use App\Models\[modelNameUc];
+use App\Services\CoreLogic\[modelNameUc]Service;
+use App\Traits\ApiResponseTrait;
+use Illuminate\Routing\Controllers\HasMiddleware;
+use Illuminate\Routing\Controllers\Middleware;
+
+class [modelNameUc]Controller extends Controller
+{
+    use ApiResponseTrait;
+
+    private [modelNameUc]Service $[modelNameLc]Service;
+
+    public static string $modelName = '[modelNameLc]'; // Model name in plural form.
+
+    public function __construct([modelNameUc]Service $[modelNameLc]Service)
+    {
+        $this->[modelNameLc]Service = $[modelNameLc]Service;
+
+    }
+
+
+
+    /**
+     * Store a newly created resource in storage.
+     */
+    public function store([modelNameUc]Request $request)
+    {
+
+    }
+
+    /**
+     * Display the specified resource.
+     */
+    public function show([modelNameUc] $[modelNameLc])
+    {
+
+    }
+
+    /**
+     * Update the specified resource in storage.
+     */
+    public function update([modelNameUc]Request $request, [modelNameUc] $[modelNameLc])
+    {
+
+    }
+
+    /**
+     * Remove the specified resource from storage.
+     */
+    public function destroy([modelNameUc] $[modelNameLc])
+    {
+
+    }
+
+
+}
