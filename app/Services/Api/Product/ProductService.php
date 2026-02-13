@@ -3,6 +3,7 @@
 
 namespace App\Services\Api\Product;
 use App\Enum\StockAction;
+use App\Events\ProductLowStockAlert;
 use App\Repository\ProductRepositoryInterface;
 use Exception;
 use Illuminate\Support\Facades\Cache;
@@ -66,6 +67,7 @@ class ProductService
         $quantity = $data['quantity'];$type = $data['type'];
         $product = $this->getProductById($id);
 
+        $previousStock = $product->stock_quantity;
         $newQuantity = $type === StockAction::INCREMENT
             ? $product->stock_quantity + $quantity
             : $product->stock_quantity - $quantity;
@@ -77,7 +79,13 @@ class ProductService
         $this->productRepository->update($id, ['stock_quantity' => $newQuantity]);
         $this->clearProductCache($id);
 
-        return $this->getProductById($id);
+        $updatedProduct = $this->getProductById($id);
+        if ($previousStock >= $product->low_stock_threshold && $newQuantity < $product->low_stock_threshold) {
+            $updatedProduct = $this->getProductById($id);
+            ProductLowStockAlert::dispatch($updatedProduct, $previousStock, $newQuantity);
+        }
+
+        return $updatedProduct;
     }
 
 

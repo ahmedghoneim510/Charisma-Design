@@ -37,7 +37,7 @@ Route::prefix('auth')->group(function () {
 
 
 # Products
-Route::prefix('products')->group(function () {
+Route::prefix('products')->middleware('throttle:60,1')->group(function () {
     Route::get('/', [ProductController::class, 'index']);
     Route::get('/low-stock', [ProductController::class, 'lowStock']);
     Route::get('/{product}', [ProductController::class, 'show']);

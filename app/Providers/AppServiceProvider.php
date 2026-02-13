@@ -2,7 +2,9 @@
 
 namespace App\Providers;
 
+use App\Events\ProductLowStockAlert;
 use App\Listeners\GenerateFillableAfterMigration;
+use App\Listeners\SendLowStockNotification;
 use App\Models\CustomerReview;
 use App\Repositories\CustomerReviewRepository;
 use App\Repository\Eloquent\ProductRepository;
@@ -28,6 +30,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-
+        Event::listen(
+            ProductLowStockAlert::class,
+            SendLowStockNotification::class
+        );
     }
 }

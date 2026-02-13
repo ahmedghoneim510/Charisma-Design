@@ -79,10 +79,6 @@ if (!function_exists('activeGuard')) {
     }
 }
 
-function translation($value)
-{
-    return __($value);
-}
 
 if (!function_exists('randomCode')) {
     /**
